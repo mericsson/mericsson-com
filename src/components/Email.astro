@@ -1,0 +1,14 @@
+---
+// Shows m..@gmail.com until clicked, which keeps the full address out of the page source.
+---
+
+<span><a href="/" class="reveal-email" title="Reveal this e-mail address">m..</a>@gmail.com</span>
+
+<script>
+  document.querySelectorAll('.reveal-email').forEach((link) =>
+    link.addEventListener('click', (event) => {
+      event.preventDefault();
+      link.replaceWith(['me', 'ricsson'].join(''));
+    })
+  );
+</script>

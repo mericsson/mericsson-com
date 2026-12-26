@@ -1,0 +1,21 @@
+---
+import { getEntry, render } from 'astro:content';
+import Email from '../../components/Email.astro';
+import Layout from '../../layouts/Layout.astro';
+
+const resume = (await getEntry('pages', 'resume'))!;
+const { Content } = await render(resume);
+---
+
+<Layout title="Resume" description={resume.data.description} path="/resume/" profile>
+  <article class="resume">
+    <header class="post-header">
+      <h1 class="post-title">Marcus Ericsson</h1>
+      <p class="post-meta">
+        <Email /> · <a href="https://www.linkedin.com/in/mericsson1">linkedin.com/in/mericsson1</a> · San
+        Francisco Bay Area
+      </p>
+    </header>
+    <div class="post-content"><Content /></div>
+  </article>
+</Layout>

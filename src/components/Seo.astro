@@ -7,9 +7,11 @@ interface Props {
   /** Canonical path. Leave it out for pages such as the 404. */
   path?: string;
   article?: { published: string; updated: string };
+  /** A page about Marcus, such as the resume. */
+  profile?: boolean;
 }
 
-const { title, description = site.description, path, article } = Astro.props;
+const { title, description = site.description, path, article, profile } = Astro.props;
 const url = path && site.url + path;
 const image = `${site.url}/social-card.png`;
 
@@ -20,6 +22,7 @@ const person = {
   url: `${site.url}/`,
   jobTitle: site.jobTitle,
   worksFor: { '@type': 'Organization', name: site.employer },
+  alumniOf: { '@type': 'CollegeOrUniversity', name: 'University of Illinois Urbana-Champaign' },
   sameAs: site.profiles,
 };
 const author = { '@id': person['@id'] };
@@ -35,7 +38,9 @@ const page = article
       dateModified: article.updated,
       author,
     }
-  : { '@type': 'WebSite', name: site.title, description, url, author };
+  : profile
+    ? { '@type': 'ProfilePage', name: title, description, url, mainEntity: author }
+    : { '@type': 'WebSite', name: site.title, description, url, author };
 const jsonLd = JSON.stringify({
   '@context': 'https://schema.org',
   '@graph': [page, person],
@@ -47,7 +52,7 @@ const jsonLd = JSON.stringify({
 {url ? <link rel="canonical" href={url} /> : <meta name="robots" content="noindex" />}
 <link rel="describedby" type="text/plain" href="/llms.txt" />
 <link rel="alternate" type="application/rss+xml" title={site.title} href="/rss.xml" />
-{article && <link rel="alternate" type="text/markdown" href={`${url}index.md`} />}
+{(article || profile) && <link rel="alternate" type="text/markdown" href={`${url}index.md`} />}
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 <meta property="og:type" content={article ? 'article' : 'website'} />
