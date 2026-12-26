@@ -10,6 +10,20 @@ Personal home page and blog: [mericsson.com](https://mericsson.com). Static site
 
 `npm run develop`
 
+## New post
+
+Add `content/blog/YYYY-MM-DD-slug.md`. The date in the file name is the publish date and becomes part of the URL.
+
+```
+---
+title: Post title
+description: "One sentence, about 150 characters. Shown on the home page, in search results, link previews and the feed."
+date: 2026-01-01T12:00:00.000Z
+---
+```
+
+`date` is the last update. When it differs from the file name, the post shows "Updated".
+
 ## Build
 
 `npm run build && npm run serve`

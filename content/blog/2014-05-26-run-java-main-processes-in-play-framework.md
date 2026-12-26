@@ -5,11 +5,11 @@ date: 2014-05-26T12:00:00.000Z
 path: /run-java-main-processes-in-play-framework/
 ---
 
-I have been working on a [side project] for a while now (more on that later!) but just wanted to share a quick helper for something I was stuck on.
+I have been working on a side project for a while now (more on that later!) but just wanted to share a quick helper for something I was stuck on.
 
 If you use [Java Play] as your web app framework and want to run a Java main process (utilizing the same Play environment) there are a few options.  Initially, I used Heroku to do this but later when moving to EC2 I needed to run them manually.
 
-First, with Heroku you can use [Heroku Scheduler].  Java Play works well with Heroku Scheduler.  For my version (2.1.3) of Java Play, to do that you need to create a Procfile that looks something like this]:
+First, with Heroku you can use [Heroku Scheduler].  Java Play works well with Heroku Scheduler.  For my version (2.1.3) of Java Play, to do that you need to create a Procfile that looks something like this:
 
     web: target/start -Dhttp.port=${PORT} ${JAVA_OPTS}
     emailworker: java -Dconfig.file=conf/application.conf -cp "target/staged/*" jobs.JobProcessMain .
@@ -21,7 +21,7 @@ Then, to run a job you can use the cron capability of Heroku Scheduler or kick i
 
 This works great but there are a few gotchas with Heroku Scheduler.
 
-1. Any time a one-off job runs, it uses Dyno resources and and can cost you money.
+1. Any time a one-off job runs, it uses Dyno resources and can cost you money.
 2. Heroku Scheduler only runs as frequent as every 15 minutes.
 
 Instead, if you would like to run a one off Java Play process manually on command line (or EC2) it is important to remember that Play Framework wraps [sbt] and sbt commands can be run inside Play.  In this case, we want to run the sbt command `runMain`.  In Java Play, the way you would do it is:
@@ -44,7 +44,6 @@ So the ideal result is:
 
 Now when the JobProcessMain completes, the `sbt exit` will be called immediately afterward.  Hope this helps!
 
-[side project]: https://zenbox.co
 [Java Play]: http://www.playframework.com/
 [Heroku Scheduler]: https://addons.heroku.com/scheduler
 [sbt]: http://www.scala-sbt.org/
