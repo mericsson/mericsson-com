@@ -1,39 +1,26 @@
 {
   "name": "mericsson.com",
   "private": true,
+  "type": "module",
   "description": "Marcus Ericsson personal blog",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "author": "Marcus Ericsson (mericsson.com)",
-  "dependencies": {
-    "gatsby": "^2.1.24",
-    "gatsby-plugin-react-helmet": "^3.0.8",
-    "gatsby-plugin-sharp": "^2.0.32",
-    "gatsby-remark-images": "^3.0.10",
-    "gatsby-source-filesystem": "^2.0.23",
-    "gatsby-transformer-remark": "^2.3.1",
-    "react": "^16.8.4",
-    "react-dom": "^16.8.4",
-    "react-helmet": "^5.2.0"
-  },
-  "devDependencies": {
-    "prettier": "^1.16.4"
-  },
   "homepage": "https://mericsson.com",
-  "keywords": [
-    "gatsby"
-  ],
   "license": "MIT",
-  "main": "n/a",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mericsson/mericsson-com"
+    "url": "git+https://github.com/mericsson/mericsson-com.git"
+  },
+  "engines": {
+    "node": ">=22"
   },
   "scripts": {
-    "build": "gatsby build",
-    "now-build": "npm run build",
-    "develop": "gatsby develop",
-    "format": "prettier --write src/**/*.{js,jsx}",
-    "start": "npm run develop",
-    "serve": "gatsby serve"
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/markdown-satteri": "^0.5.1",
+    "astro": "^7.5.3"
   }
 }

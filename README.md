@@ -1,14 +1,16 @@
 # mericsson-com
 
-Personal home page and blog: [mericsson.com](https://mericsson.com). Static site is built using [Gatsby JS](https://www.gatsbyjs.org/).
+Personal home page and blog: [mericsson.com](https://mericsson.com). Static site is built using [Astro](https://astro.build/).
 
 ## Installation
+
+Needs Node 22 (see `.nvmrc`).
 
 `npm install`
 
 ## Development
 
-`npm run develop`
+`npm run dev`
 
 ## New post
 
@@ -26,7 +28,9 @@ date: 2026-01-01T12:00:00.000Z
 
 ## Build
 
-`npm run build && npm run serve`
+`npm run build && npm run preview`
+
+The build writes plain static files to `dist/`: the pages, plus `sitemap.xml`, `rss.xml`, `llms.txt`, a Markdown copy of each post, and the `_headers` and `_redirects` files that both Netlify and Cloudflare read.
 
 ## Deploy
 

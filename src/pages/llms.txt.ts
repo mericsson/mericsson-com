@@ -1,0 +1,21 @@
+import type { APIRoute } from 'astro';
+import { getPosts } from '../lib/posts';
+import { site } from '../lib/site';
+
+export const GET: APIRoute = async () => {
+  const posts = await getPosts();
+  return new Response(
+    [
+      `# ${site.title}`,
+      ``,
+      `> ${site.description}`,
+      ``,
+      `Each post below links to its Markdown version. Drop \`index.md\` from a link for the web page.`,
+      ``,
+      `## Posts`,
+      ``,
+      ...posts.map((p) => `- [${p.title}](${p.url}index.md): ${p.published}. ${p.description}`),
+      ``,
+    ].join('\n')
+  );
+};
