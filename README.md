@@ -40,6 +40,15 @@ Current status:
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/fe53cda8-1134-4116-8c99-c89b05af6c3f/deploy-status)](https://app.netlify.com/sites/mericsson-com/deploys)
 
+### Moving to Cloudflare
+
+The plan is to host on Cloudflare Workers static assets. `cloudflare.config.ts` is ready, and `npm run check:cloudflare` builds the site and does a dry run without deploying or signing in.
+
+1. Create the Worker with `npx cf deploy ./dist`, or connect this repo in the Cloudflare dashboard (build `npm run build`, deploy `npx cf deploy ./dist`).
+2. Check the site on its `workers.dev` address.
+3. Point `mericsson.com` at the Worker as a custom domain, and redirect `www` to it.
+4. Once that is live, disconnect Netlify and delete `netlify.toml`.
+
 ## Blog Post Ideas:
 
 - Personal finance after having children.

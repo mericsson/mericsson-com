@@ -4,12 +4,14 @@ import { defineConfig } from 'astro/config';
 
 const site = 'https://mericsson.com';
 
-// Tell search engines the web page, not the Markdown copy, is the original.
-const markdownHeaders = {
-  name: 'markdown-headers',
+// Writes the _headers file that Netlify and Cloudflare read.
+const headersFile = {
+  name: 'headers-file',
   hooks: {
     'astro:build:done': async ({ dir }) => {
-      const rules = [];
+      // File names in _astro/ change with their content, so browsers can keep them.
+      const rules = ['/_astro/*\n  Cache-Control: public, max-age=31536000, immutable\n'];
+      // Tell search engines the web page, not the Markdown copy, is the original.
       for (const slug of (await readdir(dir)).sort()) {
         const exists = await access(new URL(`${slug}/index.md`, dir)).then(() => true, () => false);
         if (!exists) continue;
@@ -25,7 +27,7 @@ const markdownHeaders = {
 export default defineConfig({
   site,
   trailingSlash: 'always',
-  integrations: [markdownHeaders],
+  integrations: [headersFile],
   // Leave quotes, dashes and code blocks exactly as written.
   markdown: {
     syntaxHighlight: false,
