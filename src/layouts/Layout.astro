@@ -1,0 +1,51 @@
+---
+import type { ComponentProps } from 'astro/types';
+import Footer from '../components/Footer.astro';
+import Seo from '../components/Seo.astro';
+import '../styles/global.css';
+
+type Props = ComponentProps<typeof Seo>;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <Seo {...Astro.props} />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Source+Code+Pro&display=swap"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrapper">
+        <a href="/" class="site-title">Marcus Ericsson</a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="/#writing">Writing</a>
+          <a href="/2022-12-30-about-me/">About</a>
+          <a href="/rss.xml">RSS</a>
+        </nav>
+      </div>
+    </header>
+    <main class="page-content">
+      <div class="wrapper"><slot /></div>
+    </main>
+    <Footer />
+    {
+      /* Cloudflare Web Analytics. The token is public. Skipped in `astro dev`. */
+      import.meta.env.PROD && (
+        <script
+          is:inline
+          type="module"
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon='{"token": "f8bc61471f9c49bdab42f026d8f62bdd"}'
+        />
+      )
+    }
+  </body>
+</html>

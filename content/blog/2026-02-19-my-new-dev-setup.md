@@ -2,7 +2,6 @@
 title: Building Agents with Claude via Mobile
 description: "My laptop-free dev setup: a Digital Ocean droplet, the pi agent framework, and Claude Code on my iPhone for building and running small agents."
 date: 2026-02-19T12:00:00.000Z
-path: /developing-on-a-droplet-with-claude-via-iphone/
 ---
 
 I've been running a new development setup for a few weeks now and it's changed how I think about what a "dev environment" even needs to be.

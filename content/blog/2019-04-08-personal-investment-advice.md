@@ -2,7 +2,6 @@
 title: Personal Investment Advice
 description: "How I think about investing: keep costs low with index funds, use tax-advantaged accounts first, and pick an asset allocation you can stick with."
 date: 2026-12-26T12:00:00.000Z
-path: /personal-investment-advice/
 ---
 
 A friend recently asked me for advice on how to get started with investing their money. Here is a quick writeup I shared with him.
@@ -54,7 +53,7 @@ If you have children, 529 can be a good vehicle to save on taxes. [New York's Pl
 ## Asset Allocation
 
 The closer you are to retirement (or to needing your funds) the more of your money should be in lower risk investments i.e. Bonds. One way to achieve this is to buy Target Date Funds e.g. [Vanguard Target Retirement 2050 Fund](https://investor.vanguard.com/mutual-funds/profile/VFIFX). Its allocation is:
-![alt text](./vanguard-2050.png "Vanguard 2050 Allocation")
+![Vanguard 2050 Allocation](/2019-04-08-personal-investment-advice/vanguard-2050.png "Vanguard 2050 Allocation")
 
 Meaning its opinion is that someone our age should have 90% in stocks and 10% in bonds. A good discussion on Target Date Funds can be found [here](https://www.bogleheads.org/wiki/Target_date_funds). I think it is a good option if you want to be completely hands off.
 

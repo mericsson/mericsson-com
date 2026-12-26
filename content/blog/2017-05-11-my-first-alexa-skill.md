@@ -2,7 +2,6 @@
 title: My first Alexa Skill
 description: "What I learned building Tweet Bot, my first Alexa Skill: intents, slot types, and a workaround for accepting open-ended speech."
 date: 2017-05-11T12:00:00.000Z
-path: /my-first-alexa-skill/
 ---
 
 I've finally found the time to dig into what it takes to build an Alexa Skill.

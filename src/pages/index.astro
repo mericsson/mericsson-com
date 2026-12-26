@@ -1,0 +1,81 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { formatDate, getPosts } from '../lib/posts';
+import { site } from '../lib/site';
+
+const posts = await getPosts();
+
+const work = [
+  { url: 'https://segment.com', name: 'Twilio Segment', description: 'Director of Engineering' },
+  { url: 'https://mixmax.com', name: 'Mixmax', description: 'Lead Engineer' },
+  { url: 'https://salesforce.com', name: 'Salesforce', description: 'Lead Engineer' },
+];
+
+const favorites = [
+  {
+    url: 'https://themanagershandbook.com/',
+    name: "The Manager's Handbook",
+    description: "Guide to engineering management from Clearbit's CEO.",
+  },
+  {
+    url: 'https://staffeng.com/book',
+    name: 'Staff Engineer by Will Larson',
+    description: 'Guide to understanding and being a great Staff+ engineer.',
+  },
+  {
+    url: 'https://www.oreilly.com/library/view/the-managers-path/9781491973882/',
+    name: "The Manager's Path by Camille Fournier",
+    description: 'Prescriptive guide to all roles from intern to VP Eng.',
+  },
+  {
+    url: 'https://randsinrepose.com/archives/category/management/',
+    name: 'Rands in Repose - Management',
+    description:
+      'Entertaining and enlightening stories from the trenches. Also in book form: Managing Humans and The Art of Leadership - Small Things Done Well.',
+  },
+];
+---
+
+<Layout title={site.tagline} path="/">
+  <div class="intro">
+    <h1 class="intro-name">Marcus Ericsson</h1>
+    <p>
+      Software engineer and people leader, currently Director of Engineering at Twilio Segment. I
+      write about engineering leadership, building with AI agents, and personal finance.
+    </p>
+    <p><a href="/2022-12-30-about-me/">More about me</a></p>
+  </div>
+
+  <h2 class="page-heading" id="writing">Writing</h2>
+  <ul class="post-list">
+    {
+      posts.map((post) => (
+        <li>
+          <span class="post-meta">{formatDate(post.published)}</span>
+          <h3 class="post-link">
+            <a href={post.path}>{post.title}</a>
+          </h3>
+          <p class="post-summary">{post.description}</p>
+        </li>
+      ))
+    }
+  </ul>
+
+  {
+    [
+      { heading: 'Work', links: work },
+      { heading: 'Favorites', links: favorites },
+    ].map(({ heading, links }) => (
+      <>
+        <h2 class="page-heading">{heading}</h2>
+        <ul>
+          {links.map((link) => (
+            <li>
+              <a href={link.url} target="_blank" rel="noopener noreferrer">{link.name}</a> - {link.description}
+            </li>
+          ))}
+        </ul>
+      </>
+    ))
+  }
+</Layout>
