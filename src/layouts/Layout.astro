@@ -36,16 +36,5 @@ type Props = ComponentProps<typeof Seo>;
       <div class="wrapper"><slot /></div>
     </main>
     <Footer />
-    {
-      /* Cloudflare Web Analytics. The token is public. Skipped in `astro dev`. */
-      import.meta.env.PROD && (
-        <script
-          is:inline
-          type="module"
-          src="https://static.cloudflareinsights.com/beacon.min.js"
-          data-cf-beacon='{"token": "f8bc61471f9c49bdab42f026d8f62bdd"}'
-        />
-      )
-    }
   </body>
 </html>

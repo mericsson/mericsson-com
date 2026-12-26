@@ -46,7 +46,7 @@ Cloudflare suggests `npx cf build` and `npx cf deploy --prebuilt`, but those fai
 
 `npm run check:cloudflare` builds the site and does a dry run without deploying or signing in.
 
-Set in the Cloudflare dashboard, not in this repo: the `mericsson.com` custom domain, the redirect from `www`, and Always Use HTTPS.
+Set in the Cloudflare dashboard, not in this repo: the `mericsson.com` custom domain, the redirect from `www`, Always Use HTTPS, and Web Analytics, which Cloudflare adds to each page automatically.
 
 Netlify still builds the site as a fallback after the December 2026 move. To retire it, disconnect the repo in Netlify and delete `netlify.toml`.
 
