@@ -1,5 +1,5 @@
 import React from 'react';
-import { graphql } from 'gatsby';
+import { Link, graphql } from 'gatsby';
 
 import Layout from '../components/layout';
 import SEO from '../components/seo';
@@ -7,6 +7,7 @@ import SEO from '../components/seo';
 class BlogPostTemplate extends React.Component {
   render() {
     const post = this.props.data.markdownRemark;
+    const { previous, next } = this.props.pageContext;
     const siteTitle = this.props.data.site.siteMetadata.title;
 
     return (
@@ -41,6 +42,20 @@ class BlogPostTemplate extends React.Component {
             <div dangerouslySetInnerHTML={{ __html: post.html }} />
           </div>
         </article>
+        <nav className="post-nav" aria-label="More posts">
+          {previous && (
+            <Link to={previous.fields.slug} rel="prev">
+              <span className="post-meta">Older</span>
+              {previous.frontmatter.title}
+            </Link>
+          )}
+          {next && (
+            <Link to={next.fields.slug} rel="next" className="post-nav-next">
+              <span className="post-meta">Newer</span>
+              {next.frontmatter.title}
+            </Link>
+          )}
+        </nav>
       </Layout>
     );
   }
