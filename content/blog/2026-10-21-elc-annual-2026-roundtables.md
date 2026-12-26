@@ -1,5 +1,6 @@
 ---
 title: Hosting Two Roundtables at ELC Annual 2026
+description: "What stuck with me from hosting two ELC Annual 2026 roundtables, on engineers owning the customer loop and on operational excellence."
 date: 2026-10-21T12:00:00.000Z
 path: /2026-10-21-elc-annual-2026-roundtables/
 ---

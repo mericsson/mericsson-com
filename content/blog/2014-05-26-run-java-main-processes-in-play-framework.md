@@ -1,5 +1,6 @@
 ---
 title: Run Java main processes in Play Framework on Heroku
+description: "How to run a Java main process inside a Play Framework app, using Heroku Scheduler, a Procfile, or sbt's run-main on your own server."
 date: 2014-05-26T12:00:00.000Z
 path: /run-java-main-processes-in-play-framework/
 ---

@@ -1,5 +1,6 @@
 ---
 title: A Second Brain for Me and My Agents
+description: "How I built a second brain of over 1,000 markdown notes that Claude can read and write: capture, organize, index and instruct."
 date: 2026-12-18T12:00:00.000Z
 path: /2026-12-18-second-brain-for-me-and-my-agents/
 ---

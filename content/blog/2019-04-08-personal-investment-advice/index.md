@@ -1,5 +1,6 @@
 ---
 title: Personal Investment Advice
+description: "How I think about investing: keep costs low with index funds, use tax-advantaged accounts first, and pick an asset allocation you can stick with."
 date: 2021-12-29T12:00:00.000Z
 path: /personal-investment-advice/
 ---

@@ -1,5 +1,6 @@
 ---
 title: Postgres and Snake Case
+description: "A lightweight way to use snake case in Postgres and camel case in Node.js without an ORM, using snakecase-keys and camelcase-keys."
 date: 2019-03-07T12:00:00.000Z
 path: /postrges-and-snake-case/
 ---

@@ -1,5 +1,6 @@
 ---
 title: EOY Personal Finance Checklist
+description: "My year-end personal finance checklist: spend the FSA, harvest tax losses, review kids' UTMA accounts, plan donations and check 401k contributions."
 date: 2025-04-13T12:00:00.000Z
 path: /eoy-personal-finance-checklist
 ---
