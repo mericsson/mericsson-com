@@ -15,7 +15,8 @@ class BlogIndex extends React.Component {
     return (
       <Layout location={this.props.location} title={siteTitle}>
         <SEO
-          title="Home"
+          title="Software Engineer & People Leader"
+          path="/"
           keywords={[`blog`, `marcus ericsson`, `engineer`]}
         />
         <Bio />

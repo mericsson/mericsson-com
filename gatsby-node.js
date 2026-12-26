@@ -1,5 +1,6 @@
 const path = require(`path`)
 const { createFilePath } = require(`gatsby-source-filesystem`)
+const writeDiscoveryFiles = require(`./lib/discovery-files`)
 
 exports.createPages = ({ graphql, actions }) => {
   const { createPage } = actions
@@ -64,3 +65,6 @@ exports.onCreateNode = ({ node, actions, getNode }) => {
     })
   }
 }
+
+exports.onPostBuild = ({ graphql }) =>
+  writeDiscoveryFiles(graphql, path.join(__dirname, `public`))

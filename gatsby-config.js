@@ -2,7 +2,7 @@ module.exports = {
   siteMetadata: {
     title: `Marcus Ericsson`,
     author: `Marcus Ericsson`,
-    description: `Marcus Ericsson personal website.`,
+    description: `Marcus Ericsson is a software engineer and people leader, currently Director of Engineering at Twilio Segment. He writes about engineering leadership, AI agents and personal finance.`,
     siteUrl: `https://mericsson.com`,
   },
   plugins: [
