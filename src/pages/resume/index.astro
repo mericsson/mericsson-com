@@ -1,6 +1,5 @@
 ---
 import { getEntry, render } from 'astro:content';
-import Email from '../../components/Email.astro';
 import Layout from '../../layouts/Layout.astro';
 
 const resume = (await getEntry('pages', 'resume'))!;
@@ -11,10 +10,7 @@ const { Content } = await render(resume);
   <article class="resume">
     <header class="post-header">
       <h1 class="post-title">Marcus Ericsson</h1>
-      <p class="post-meta">
-        <Email /> · <a href="https://www.linkedin.com/in/mericsson1">linkedin.com/in/mericsson1</a> · San
-        Francisco Bay Area
-      </p>
+      <p class="post-meta">San Francisco Bay Area<span class="print-only"> · mericsson.com</span></p>
     </header>
     <div class="post-content"><Content /></div>
   </article>
