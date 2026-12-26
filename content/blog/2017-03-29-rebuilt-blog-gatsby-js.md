@@ -5,7 +5,7 @@ date: 2017-03-29T12:00:00.000Z
 path: /rebuilt-blog-gatsby-js/
 ---
 
-As part of launching [zenbox.co](/zenbox-beta/) I wanted to revamp this blog and try to blog more actively.
+As part of launching zenbox.co I wanted to revamp this blog and try to blog more actively.
 
 Since I've been messing around with React JS a lot lately, I was really excited to see [gatsby-js](https://github.com/gatsbyjs/gatsby) as a way to literally bring those learnings to my blog. The [gatsby starter blog](https://github.com/gatsbyjs/gatsby-starter-blog) was a great way to get started but I eventually hand-wrote everything to get it set up just how I'd like it. I also used the [minima](https://github.com/jekyll/minima) jekyll theme with a tiny bit of customization.
 
