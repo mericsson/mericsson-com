@@ -30,19 +30,11 @@ date: 2026-01-01T12:00:00.000Z
 
 `npm run build && npm run preview`
 
-The build writes plain static files to `dist/`: the pages, plus `sitemap.xml`, `rss.xml`, `llms.txt`, a Markdown copy of each post, and the `_headers` and `_redirects` files that both Netlify and Cloudflare read.
+The build writes plain static files to `dist/`: the pages, plus `sitemap.xml`, `rss.xml`, `llms.txt`, a Markdown copy of each post, and the `_headers` and `_redirects` files that Cloudflare reads.
 
 ## Deploy
 
-[Netlify](https://netlify.com) redeploys anytime `master` branch is updated.
-
-Current status: 
-
-[![Netlify Status](https://api.netlify.com/api/v1/badges/fe53cda8-1134-4116-8c99-c89b05af6c3f/deploy-status)](https://app.netlify.com/sites/mericsson-com/deploys)
-
-### Moving to Cloudflare
-
-The plan is to host on Cloudflare Workers static assets. A copy already runs at [mericsson-com.mericsson.workers.dev](https://mericsson-com.mericsson.workers.dev), and Cloudflare redeploys it on every push to `master`. `mericsson.com` itself is still on Netlify.
+[mericsson.com](https://mericsson.com) is hosted on Cloudflare Workers static assets. Cloudflare redeploys it on every push to `master`, and builds a preview for other branches.
 
 Build settings in the Cloudflare dashboard:
 
@@ -54,10 +46,9 @@ Cloudflare suggests `npx cf build` and `npx cf deploy --prebuilt`, but those fai
 
 `npm run check:cloudflare` builds the site and does a dry run without deploying or signing in.
 
-Still to do:
+Set in the Cloudflare dashboard, not in this repo: the `mericsson.com` custom domain, the redirect from `www`, and Always Use HTTPS.
 
-1. Point `mericsson.com` at the Worker as a custom domain, and redirect `www` to it.
-2. Once that is live, disconnect Netlify and delete `netlify.toml`.
+Netlify still builds the site as a fallback after the December 2026 move. To retire it, disconnect the repo in Netlify and delete `netlify.toml`.
 
 ## Blog Post Ideas:
 
