@@ -1,5 +1,6 @@
 ---
 title: Stripe and Github Pages
+description: "Comparing Squarespace, Square Market, PayPal and Stripe for a small pastry shop, and how I took payments on GitHub Pages with Stripe Checkout."
 date: 2015-02-07T12:00:00.000Z
 path: /stripe-and-github-pages/
 ---

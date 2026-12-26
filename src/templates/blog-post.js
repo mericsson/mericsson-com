@@ -13,11 +13,10 @@ class BlogPostTemplate extends React.Component {
       <Layout location={this.props.location} title={siteTitle}>
         <SEO
           title={post.frontmatter.title}
-          description={post.excerpt}
+          description={post.frontmatter.description}
           path={post.fields.slug}
           article={{
-            // The slug keeps the original date; the frontmatter date is the last update.
-            published: post.fields.slug.slice(1, 11),
+            published: post.fields.isoPublished,
             modified: post.frontmatter.isoDate,
           }}
         />
@@ -25,9 +24,17 @@ class BlogPostTemplate extends React.Component {
           <header className="post-header">
             <h1 className="post-title">{post.frontmatter.title}</h1>
             <p className="post-meta">
-              <time dateTime={post.frontmatter.isoDate}>
-                Last updated {post.frontmatter.date}
+              <time dateTime={post.fields.isoPublished}>
+                {post.fields.published}
               </time>
+              {post.frontmatter.isoDate !== post.fields.isoPublished && (
+                <span>
+                  {` · Updated `}
+                  <time dateTime={post.frontmatter.isoDate}>
+                    {post.frontmatter.date}
+                  </time>
+                </span>
+              )}
             </p>
           </header>
           <div className="post-content">
@@ -51,14 +58,16 @@ export const pageQuery = graphql`
     }
     markdownRemark(fields: { slug: { eq: $slug } }) {
       id
-      excerpt(pruneLength: 160)
       html
       fields {
         slug
+        published(formatString: "MMMM D, YYYY")
+        isoPublished: published(formatString: "YYYY-MM-DD")
       }
       frontmatter {
         title
-        date(formatString: "MMMM DD, YYYY")
+        description
+        date(formatString: "MMMM D, YYYY")
         isoDate: date(formatString: "YYYY-MM-DD")
       }
     }

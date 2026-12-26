@@ -1,5 +1,6 @@
 ---
 title: Rebuilt my blog with Gatsby JS
+description: "Why I rebuilt this blog with Gatsby and React, what I liked about it, and the tricky parts of hosting it on GitHub Pages."
 date: 2017-03-29T12:00:00.000Z
 path: /rebuilt-blog-gatsby-js/
 ---

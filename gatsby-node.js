@@ -10,7 +10,7 @@ exports.createPages = ({ graphql, actions }) => {
     `
       {
         allMarkdownRemark(
-          sort: { fields: [frontmatter___date], order: DESC }
+          sort: { fields: [fields___published], order: DESC }
           limit: 1000
         ) {
           edges {
@@ -62,6 +62,12 @@ exports.onCreateNode = ({ node, actions, getNode }) => {
       name: `slug`,
       node,
       value,
+    })
+    // The slug starts with the publish date. The frontmatter date is the last update.
+    createNodeField({
+      name: `published`,
+      node,
+      value: value.slice(1, 11),
     })
   }
 }

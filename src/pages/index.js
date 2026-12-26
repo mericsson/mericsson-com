@@ -26,7 +26,7 @@ class BlogIndex extends React.Component {
             const title = node.frontmatter.title || node.fields.slug;
             return (
               <li className="posts-item" key={node.fields.slug}>
-                <span className="post-meta">{node.frontmatter.date}</span>
+                <span className="post-meta">{node.fields.published}</span>
                 <h2>
                   <span className={'post-link'}>
                     <Link to={node.fields.slug}>{title}</Link>
@@ -50,15 +50,14 @@ export const pageQuery = graphql`
         title
       }
     }
-    allMarkdownRemark(sort: { fields: [frontmatter___date], order: DESC }) {
+    allMarkdownRemark(sort: { fields: [fields___published], order: DESC }) {
       edges {
         node {
-          excerpt
           fields {
             slug
+            published(formatString: "MMMM D, YYYY")
           }
           frontmatter {
-            date(formatString: "MMMM DD, YYYY")
             title
           }
         }

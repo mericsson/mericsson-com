@@ -1,6 +1,7 @@
 ---
 title: Introducing Arkiv - GMail Native Organizer
-date: 2022-11-29T12:00:00.000Z
+description: "Arkiv is a Gmail organizer built entirely in Google Apps Script: 180 lines of TypeScript, no servers and no external dependencies."
+date: 2022-11-28T12:00:00.000Z
 path: /introducing-arkiv-gmail-native-organizer
 ---
 
