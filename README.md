@@ -42,12 +42,22 @@ Current status:
 
 ### Moving to Cloudflare
 
-The plan is to host on Cloudflare Workers static assets. `cloudflare.config.ts` is ready, and `npm run check:cloudflare` builds the site and does a dry run without deploying or signing in.
+The plan is to host on Cloudflare Workers static assets. A copy already runs at [mericsson-com.mericsson.workers.dev](https://mericsson-com.mericsson.workers.dev), and Cloudflare redeploys it on every push to `master`. `mericsson.com` itself is still on Netlify.
 
-1. Create the Worker with `npx cf deploy ./dist`, or connect this repo in the Cloudflare dashboard (build `npm run build`, deploy `npx cf deploy ./dist`).
-2. Check the site on its `workers.dev` address.
-3. Point `mericsson.com` at the Worker as a custom domain, and redirect `www` to it.
-4. Once that is live, disconnect Netlify and delete `netlify.toml`.
+Build settings in the Cloudflare dashboard:
+
+- Build command: `npm run build`
+- Deploy command: `npx cf deploy ./dist`
+- Preview command: `npx cf previews deploy ./dist`
+
+Cloudflare suggests `npx cf build` and `npx cf deploy --prebuilt`, but those fail here: they expect a build format that a plain static site doesn't produce.
+
+`npm run check:cloudflare` builds the site and does a dry run without deploying or signing in.
+
+Still to do:
+
+1. Point `mericsson.com` at the Worker as a custom domain, and redirect `www` to it.
+2. Once that is live, disconnect Netlify and delete `netlify.toml`.
 
 ## Blog Post Ideas:
 
