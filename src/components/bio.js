@@ -1,10 +1,10 @@
 import React from "react"
+import { Link } from "gatsby"
 
-function makeLink(project) {
-  const { url, name, description } = project;
+function makeLink({ url, name, description }) {
   return (
     <li key={name}>
-      <a href={url} title={description} target="_blank" rel="noopener noreferrer">{name}</a> - {description}
+      <a href={url} target="_blank" rel="noopener noreferrer">{name}</a> - {description}
     </li>
   );
 }
@@ -41,27 +41,29 @@ const favorites = [{
   description: 'Entertaining and enlightening stories from the trenches. Also in book form: Managing Humans and The Art of Leadership - Small Things Done Well.'
 }]
 
-function Bio() {
-
-  const projectLinks = projects.map(makeLink)
-  const favoriteLinks = favorites.map(makeLink)
-
+export function Intro() {
   return (
-
-    <div className="home">
-      <div className="about">
-        Software Engineer & People Leader.
-      </div>
-      <h1 className="page-heading">Work</h1>
-      <ul>
-        {projectLinks}
-      </ul>
-      <h1 className="page-heading">Favorites</h1>
-      <ul>
-        {favoriteLinks}
-      </ul>
+    <div className="intro">
+      <h1 className="intro-name">Marcus Ericsson</h1>
+      <p>
+        Software engineer and people leader, currently Director of Engineering
+        at Twilio Segment. I write about engineering leadership, building with
+        AI agents, and personal finance.
+      </p>
+      <p>
+        <Link to="/2022-12-30-about-me/">More about me</Link>
+      </p>
     </div>
   )
 }
 
-export default Bio
+export function WorkAndFavorites() {
+  return (
+    <div>
+      <h2 className="page-heading">Work</h2>
+      <ul>{projects.map(makeLink)}</ul>
+      <h2 className="page-heading">Favorites</h2>
+      <ul>{favorites.map(makeLink)}</ul>
+    </div>
+  )
+}

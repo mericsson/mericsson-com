@@ -1,24 +1,21 @@
 import React from 'react';
 import { Link } from 'gatsby';
-import PropTypes from 'prop-types';
 
-class Header extends React.Component {
-  render() {
-    return (
-      <header className="site-header">
-        <div className="wrapper">
-          <Link to={'/'}>
-            <span className="site-title">Marcus Ericsson</span>
-          </Link>
-        </div>
-      </header>
-    );
-  }
+function Header() {
+  return (
+    <header className="site-header">
+      <div className="wrapper">
+        <Link to="/" className="site-title">
+          Marcus Ericsson
+        </Link>
+        <nav className="site-nav" aria-label="Main">
+          <Link to="/#writing">Writing</Link>
+          <Link to="/2022-12-30-about-me/">About</Link>
+          <a href="/rss.xml">RSS</a>
+        </nav>
+      </div>
+    </header>
+  );
 }
-
-Header.propTypes = {
-  title: PropTypes.string.isRequired,
-  path: PropTypes.string.isRequired,
-};
 
 export default Header;

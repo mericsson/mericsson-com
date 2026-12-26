@@ -4,19 +4,17 @@ import Footer from './Footer';
 
 class Layout extends React.Component {
   render() {
-    const { location, children } = this.props;
+    const { children } = this.props;
 
     return (
       <div>
-        <Header type="main" title="Marcus Ericsson" path={location.pathname} />
-        <div className="page-content">
-          <div className="page-content">
-            <div className="wrapper">{children}</div>
-          </div>
-        </div>
+        <Header />
+        <main className="page-content">
+          <div className="wrapper">{children}</div>
+        </main>
         <Footer />
         <link
-          href="https://fonts.googleapis.com/css?family=Athiti|Source+Code+Pro"
+          href="https://fonts.googleapis.com/css?family=Source+Code+Pro&display=swap"
           rel="stylesheet"
         />
       </div>

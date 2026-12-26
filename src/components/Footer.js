@@ -71,13 +71,13 @@ class Footer extends React.Component {
             <div className="footer-col footer-col-2">
               <ul className="social-media-list">
                 <li>
-                  <a href="https://github.com/mericsson" target="_blank" title="GitHub profile">
+                  <a href="https://github.com/mericsson" target="_blank" rel="noopener noreferrer" title="GitHub profile">
                     <span className="icon icon--github">{github}</span>
                     <span className="username">mericsson</span>
                   </a>
                 </li>
                 <li>
-                  <a href="https://www.linkedin.com/in/mericsson1" target="_blank" title="LinkedIn profile">
+                  <a href="https://www.linkedin.com/in/mericsson1" target="_blank" rel="noopener noreferrer" title="LinkedIn profile">
                     <span className="icon icon--linkedin">{linkedin}</span>
                     <span className="username">mericsson1</span>
                   </a>

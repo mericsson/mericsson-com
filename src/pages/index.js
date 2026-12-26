@@ -1,10 +1,9 @@
 import React from 'react';
 import { Link, graphql } from 'gatsby';
 
-import Bio from '../components/bio';
+import { Intro, WorkAndFavorites } from '../components/bio';
 import Layout from '../components/layout';
 import SEO from '../components/seo';
-// import { rhythm } from '../utils/typography';
 
 class BlogIndex extends React.Component {
   render() {
@@ -19,23 +18,23 @@ class BlogIndex extends React.Component {
           path="/"
           keywords={[`blog`, `marcus ericsson`, `engineer`]}
         />
-        <Bio />
-        <h1 className="page-heading">Posts</h1>
+        <Intro />
+        <h2 className="page-heading" id="writing">Writing</h2>
         <ul className="post-list">
           {posts.map(({ node }) => {
             const title = node.frontmatter.title || node.fields.slug;
             return (
               <li className="posts-item" key={node.fields.slug}>
                 <span className="post-meta">{node.fields.published}</span>
-                <h2>
-                  <span className={'post-link'}>
-                    <Link to={node.fields.slug}>{title}</Link>
-                  </span>
-                </h2>
+                <h3 className="post-link">
+                  <Link to={node.fields.slug}>{title}</Link>
+                </h3>
+                <p className="post-summary">{node.frontmatter.description}</p>
               </li>
             );
           })}
         </ul>
+        <WorkAndFavorites />
       </Layout>
     );
   }
@@ -59,6 +58,7 @@ export const pageQuery = graphql`
           }
           frontmatter {
             title
+            description
           }
         }
       }
