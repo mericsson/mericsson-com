@@ -5,13 +5,20 @@ import { site } from '../lib/site';
 
 const posts = await getPosts();
 
-const work = [
-  { url: 'https://segment.com', name: 'Twilio Segment', description: 'Director of Engineering' },
-  { url: 'https://mixmax.com', name: 'Mixmax', description: 'Lead Engineer' },
-  { url: 'https://salesforce.com', name: 'Salesforce', description: 'Lead Engineer' },
+interface Item {
+  url?: string;
+  name: string;
+  description: string;
+}
+
+const work: Item[] = [
+  { url: 'https://segment.com', name: 'Twilio Segment', description: 'Director of Engineering, 2019 to present' },
+  { url: 'https://mixmax.com', name: 'Mixmax', description: 'Tech Lead' },
+  { name: 'Y Combinator-backed fintech startup', description: 'CTO' },
+  { url: 'https://salesforce.com', name: 'Salesforce', description: 'Lead Member of Technical Staff, 2007 to 2017' },
 ];
 
-const favorites = [
+const favorites: Item[] = [
   {
     url: 'https://themanagershandbook.com/',
     name: "The Manager's Handbook",
@@ -40,10 +47,11 @@ const favorites = [
   <div class="intro">
     <h1 class="intro-name">Marcus Ericsson</h1>
     <p>
-      Software engineer and people leader, currently Director of Engineering at Twilio Segment. I
-      write about engineering leadership, building with AI agents, and personal finance.
+      Software engineer and people leader, currently Director of Engineering at Twilio Segment, where
+      I lead our Audiences & Journeys products. I write about engineering leadership, building with
+      AI agents, and personal finance.
     </p>
-    <p><a href="/2022-12-30-about-me/">More about me</a></p>
+    <p><a href="/2022-12-30-about-me/">More about me</a> · <a href="/resume/">Resume</a></p>
   </div>
 
   <h2 class="page-heading" id="writing">Writing</h2>
@@ -71,10 +79,11 @@ const favorites = [
         <ul>
           {links.map((link) => (
             <li>
-              <a href={link.url} target="_blank" rel="noopener noreferrer">{link.name}</a> - {link.description}
+              {link.url ? <a href={link.url} target="_blank" rel="noopener noreferrer">{link.name}</a> : link.name} - {link.description}
             </li>
           ))}
         </ul>
+        {heading === 'Work' && <p><a href="/resume/">Full resume</a></p>}
       </>
     ))
   }

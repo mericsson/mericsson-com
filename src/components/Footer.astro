@@ -1,8 +1,12 @@
+---
+import Email from './Email.astro';
+---
+
 <footer class="site-footer">
   <div class="wrapper">
     <div class="footer-col-wrapper">
       <div class="footer-col footer-col-1">
-        <span><a href="/" id="reveal-email" title="Reveal this e-mail address">m..</a>@gmail.com</span>
+        <Email />
       </div>
       <div class="footer-col footer-col-2">
         <ul class="social-media-list">
@@ -28,12 +32,3 @@
     </div>
   </div>
 </footer>
-
-<script>
-  // Keeps the full address out of the page source.
-  const link = document.getElementById('reveal-email');
-  link?.addEventListener('click', (event) => {
-    event.preventDefault();
-    link.replaceWith(['me', 'ricsson'].join(''));
-  });
-</script>

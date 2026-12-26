@@ -12,6 +12,10 @@ Needs Node 22 (see `.nvmrc`).
 
 `npm run dev`
 
+## Resume
+
+The public resume at `/resume/` comes from `content/pages/resume.md`. This repo is public, so keep the phone number and email address out of it.
+
 ## New post
 
 Add `content/blog/YYYY-MM-DD-slug.md`. The date in the file name is the publish date and becomes part of the URL.
