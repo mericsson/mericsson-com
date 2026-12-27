@@ -16,7 +16,7 @@ Before Segment I worked at startups. I tried my hand at my own, was CTO of a Y C
 
 I started my career at Salesforce and stayed for ten years, from 2007 to 2017. I architected Salesforce Topics there, and did short stints in Paris and Stockholm.
 
-The details are in my [resume](/resume/). If you're joining my team, or wondering what that's like, read [How I work with my team](/2022-12-30-about-me/).
+There's more detail on my [experience](/experience/) page. If you're joining my team, or wondering what that's like, read [How I work with my team](/2022-12-30-about-me/).
 
 ## Talks and projects
 

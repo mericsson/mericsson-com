@@ -12,7 +12,7 @@ export const GET: APIRoute = async () => {
       ``,
       `About: [Background, talks, projects and a short bio](${site.url}/about/index.md)`,
       ``,
-      `Resume: [Marcus Ericsson's resume](${site.url}/resume/index.md)`,
+      `Experience: [Marcus Ericsson's roles and work](${site.url}/experience/index.md)`,
       ``,
       `Each post below links to its Markdown version. Drop \`index.md\` from a link for the web page.`,
       ``,

@@ -155,7 +155,7 @@ pre > code { border: 0; padding-right: 0; padding-left: 0; }
 
 .print-only { display: none; }
 
-/* The resume prints as a clean document. */
+/* The experience page prints as a clean document. */
 @media print {
     .print-only { display: inline; }
     body { border-top: 0; font-size: 11pt; line-height: 1.4; background: #fff; color: #000; }
