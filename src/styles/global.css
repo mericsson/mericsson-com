@@ -63,7 +63,7 @@ pre > code { border: 0; padding-right: 0; padding-left: 0; }
 
 
 .site-nav a { display: inline-block; padding: 12px 0; margin-left: 20px; font-size: 16px; }
-@media screen and (max-width: 480px) { .site-nav a { margin-left: 0; margin-right: 18px; padding-top: 0; } }
+@media screen and (max-width: 480px) { .site-nav a { margin-left: 0; margin-right: 16px; } .site-nav a:last-child { margin-right: 0; } }
 
 /** Site footer */
 .site-footer { border-top: 1px solid #e8e8e8; padding: 30px 0; }
@@ -93,13 +93,17 @@ pre > code { border: 0; padding-right: 0; padding-left: 0; }
 .intro-name { font-size: 36px; }
 
 .post-list { margin-left: 0; list-style: none; }
-.post-list > li { margin-bottom: 30px; }
+.post-list > li { margin-bottom: 14px; }
+.post-row { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; }
+.post-row .post-meta { flex: none; font-size: 15px; }
 
 .post-meta { font-size: 15.75px; color: #666; }
 
-.post-link { font-size: 21px; margin-bottom: 4px; }
+.post-link { font-size: 18px; margin-bottom: 0; }
 
-.post-summary { margin-bottom: 0; }
+.post-star { margin-right: 6px; }
+
+.post-summary { margin-bottom: 0; font-size: 16px; }
 
 /** Posts */
 .post-header { margin-bottom: 30px; }
@@ -125,6 +129,9 @@ pre > code { border: 0; padding-right: 0; padding-left: 0; }
     padding: 4px;
 }
 
+.reveal-email { font: inherit; color: #1f66c7; background: none; border: 0; padding: 0; cursor: pointer; }
+.reveal-email:hover { text-decoration: underline; }
+
 /* Dark mode */
 
 @media (prefers-color-scheme: dark) {
@@ -133,7 +140,7 @@ pre > code { border: 0; padding-right: 0; padding-left: 0; }
         color: rgb(201, 209, 217);
     }
 
-    a { color: #6cb0ff; }
+    a, .reveal-email { color: #6cb0ff; }
 
     .post-meta, .footer-col-wrapper, blockquote { color: #9aa4af; }
     .icon > svg path { fill: #9aa4af; }

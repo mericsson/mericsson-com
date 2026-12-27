@@ -30,6 +30,8 @@ date: 2026-01-01T12:00:00.000Z
 
 `date` is the last update. When it differs from the file name, the post shows "Updated".
 
+Add `featured: true` to star a post on the home page and show its description there. Keep it to the best three or four.
+
 ## Build
 
 `npm run build && npm run preview`

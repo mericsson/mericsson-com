@@ -2,7 +2,7 @@ export const site = {
   title: 'Marcus Ericsson',
   tagline: 'Software Engineer & People Leader',
   description:
-    'Marcus Ericsson is a software engineer and people leader, currently Director of Engineering at Twilio Segment. He writes about engineering leadership, AI agents and personal finance.',
+    'Marcus Ericsson is a software engineer and people leader, currently Director of Engineering at Twilio Segment. He writes about engineering leadership and building with AI agents.',
   url: 'https://mericsson.com',
   jobTitle: 'Director of Engineering',
   employer: 'Twilio Segment',

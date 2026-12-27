@@ -2,6 +2,7 @@
 title: A Second Brain for Me and My Agents
 description: "How I built a second brain of over 1,000 markdown notes that Claude can read and write: capture, organize, index and instruct."
 date: 2026-12-18T12:00:00.000Z
+featured: true
 ---
 
 In February I wrote about [building agents from my phone](/2026-02-19-my-new-dev-setup/). I ended that post saying the real work was figuring out what useful, persistent agents actually look like.
