@@ -26,7 +26,7 @@ If you're joining my team, or wondering what that's like, read [How I work with 
 
 **Tech Lead and CTO** · 2017 to 2019
 
-I tried my hand at my own startup first. At [Mixmax](https://mixmax.com/), a sales engagement tool, I was tech lead for integrations, including Salesforce and Twilio. As CTO of a Y Combinator-backed fintech, I built the banking integration that managed $10M in assets.
+At [Mixmax](https://mixmax.com/), a sales engagement tool, I was tech lead for integrations, including Salesforce and Twilio. As CTO of a Y Combinator-backed fintech, I built the banking integration that managed $10M in assets. I also tried my hand at my own startup.
 
 ### Salesforce
 
