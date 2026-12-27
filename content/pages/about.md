@@ -10,7 +10,7 @@ I write here about leading engineering teams, building with AI agents, and the s
 
 ## Work
 
-I joined Segment in 2019 as a Staff Engineer and moved into people leadership from there. At its peak my organization was about 50 engineers and 5 engineering managers. I led the development of [Linked Audiences](https://www.twilio.com/en-us/press/releases/linked-audiences), which took eight teams a year and a half to bring from zero to one.
+I joined Segment in 2019 as a Staff Engineer and moved into people leadership from there. At its peak my organization was about 50 engineers and 5 engineering managers. I led the zero-to-one development of [Linked Audiences](https://www.twilio.com/en-us/press/releases/linked-audiences).
 
 Before Segment I worked at startups. I tried my hand at my own, was CTO of a Y Combinator-backed fintech, and was a tech lead at [Mixmax](https://mixmax.com/).
 
@@ -24,7 +24,6 @@ The details are in my [resume](/resume/). If you're joining my team, or wonderin
 - **[action-destinations](https://github.com/segmentio/action-destinations):** Segment's open source SDK for building integrations, with 350+ contributors. It came out of my work on Segment Developer Center.
 - **[Second brain](/2026-12-18-second-brain-for-me-and-my-agents/):** over 1,000 markdown notes that my agents and I share.
 - **[Arkiv](/2022-11-28-introducing-arkiv-gmail-native-organizer/):** a Gmail organizer in 180 lines of TypeScript. The code is [on GitHub](https://github.com/mericsson/arkiv).
-- **Tab Tidy and Snap:** a browser extension and a Mac window organizer, each built for an audience of one. More in my [2026 Year in Review](/2026-12-25-2026-year-in-review/).
 
 ## Outside of work
 
