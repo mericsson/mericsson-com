@@ -29,3 +29,7 @@ export const formatDate = (isoDate: string) =>
 
 export const escapeXml = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+/** Root-relative Markdown links need the domain when read away from the site. */
+export const absoluteLinks = (markdown: string) =>
+  markdown.replace(/\]\(\/(?!\/)/g, `](${site.url}/`);

@@ -1,8 +1,8 @@
 # Post URLs from before dated slugs. Both forms are listed because Cloudflare matches paths exactly.
 /developing-on-a-droplet-with-claude-via-iphone/ /2026-02-19-my-new-dev-setup/ 301
 /developing-on-a-droplet-with-claude-via-iphone /2026-02-19-my-new-dev-setup/ 301
-/about-me/ /2022-12-30-about-me/ 301
-/about-me /2022-12-30-about-me/ 301
+/about-me/ /about/ 301
+/about-me /about/ 301
 /introducing-arkiv-gmail-native-organizer/ /2022-11-28-introducing-arkiv-gmail-native-organizer/ 301
 /introducing-arkiv-gmail-native-organizer /2022-11-28-introducing-arkiv-gmail-native-organizer/ 301
 /eoy-personal-finance-checklist/ /2020-12-22-eoy-personal-finance-checklist/ 301
