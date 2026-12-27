@@ -1,14 +1,19 @@
 ---
-// Shows m..@gmail.com until clicked, which keeps the full address out of the page source.
+// A button that turns into the e-mail link when clicked, which keeps the full address out of the page source.
 ---
 
-<span><a href="/" class="reveal-email" title="Reveal this e-mail address">m..</a>@gmail.com</span>
+<button type="button" class="reveal-email" data-parts="moc.liamg nosscirem">Show my email</button>
 
 <script>
-  document.querySelectorAll('.reveal-email').forEach((link) =>
-    link.addEventListener('click', (event) => {
-      event.preventDefault();
-      link.replaceWith(['me', 'ricsson'].join(''));
+  document.querySelectorAll<HTMLButtonElement>('.reveal-email').forEach((button) =>
+    button.addEventListener('click', () => {
+      // Stored backwards in the page: the build would join plain pieces back into the full address.
+      const address = [...button.dataset.parts!].reverse().join('').replace(' ', '@');
+      const link = document.createElement('a');
+      link.href = `mailto:${address}`;
+      link.textContent = address;
+      button.replaceWith(link);
+      link.focus();
     })
   );
 </script>

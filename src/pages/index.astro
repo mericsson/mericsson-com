@@ -1,22 +1,15 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { formatDate, getPosts } from '../lib/posts';
+import { formatShortDate, getPosts } from '../lib/posts';
 import { site } from '../lib/site';
 
 const posts = await getPosts();
 
 interface Item {
-  url?: string;
+  url: string;
   name: string;
   description: string;
 }
-
-const work: Item[] = [
-  { url: 'https://segment.com', name: 'Twilio Segment', description: 'Director of Engineering, 2019 to present' },
-  { url: 'https://mixmax.com', name: 'Mixmax', description: 'Tech Lead' },
-  { name: 'Y Combinator-backed fintech startup', description: 'CTO' },
-  { url: 'https://salesforce.com', name: 'Salesforce', description: 'Lead Member of Technical Staff, 2007 to 2017' },
-];
 
 const favorites: Item[] = [
   {
@@ -47,11 +40,13 @@ const favorites: Item[] = [
   <div class="intro">
     <h1 class="intro-name">Marcus Ericsson</h1>
     <p>
-      Software engineer and people leader, currently Director of Engineering at Twilio Segment, where
-      I lead our Audiences & Journeys products. I write about engineering leadership, building with
-      AI agents, and personal finance.
+      Hi, I'm Marcus. I'm Director of Engineering at Twilio Segment, where I lead our Audiences &
+      Journeys products. Before that I worked at startups and spent ten years at Salesforce.
     </p>
-    <p><a href="/about/">More about me</a></p>
+    <p>
+      I write about leading engineering teams, building with AI agents, and the small tools I make
+      for myself. New here? Start with the starred posts, or read <a href="/about/">more about me</a>.
+    </p>
   </div>
 
   <h2 class="page-heading" id="writing">Writing</h2>
@@ -59,32 +54,27 @@ const favorites: Item[] = [
     {
       posts.map((post) => (
         <li>
-          <span class="post-meta">{formatDate(post.published)}</span>
-          <h3 class="post-link">
-            <a href={post.path}>{post.title}</a>
-          </h3>
-          <p class="post-summary">{post.description}</p>
+          <div class="post-row">
+            <h3 class="post-link">
+              {post.featured && <span class="post-star" role="img" aria-label="Recommended">⭐</span>}
+              <a href={post.path}>{post.title}</a>
+            </h3>
+            <time class="post-meta" datetime={post.published}>{formatShortDate(post.published)}</time>
+          </div>
+          {post.featured && <p class="post-summary">{post.description}</p>}
         </li>
       ))
     }
   </ul>
 
-  {
-    [
-      { heading: 'Work', links: work },
-      { heading: 'Favorites', links: favorites },
-    ].map(({ heading, links }) => (
-      <>
-        <h2 class="page-heading">{heading}</h2>
-        <ul>
-          {links.map((link) => (
-            <li>
-              {link.url ? <a href={link.url} target="_blank" rel="noopener noreferrer">{link.name}</a> : link.name} - {link.description}
-            </li>
-          ))}
-        </ul>
-        {heading === 'Work' && <p><a href="/resume/">Full resume</a></p>}
-      </>
-    ))
-  }
+  <h2 class="page-heading">Favorites</h2>
+  <ul>
+    {
+      favorites.map((link) => (
+        <li>
+          <a href={link.url} target="_blank" rel="noopener noreferrer">{link.name}</a> - {link.description}
+        </li>
+      ))
+    }
+  </ul>
 </Layout>
