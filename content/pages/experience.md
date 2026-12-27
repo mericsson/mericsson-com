@@ -1,43 +1,33 @@
 ---
 title: Experience
-description: "The experience of Marcus Ericsson, engineering people leader with 19 years of experience at Twilio Segment, Mixmax, a Y Combinator-backed fintech and Salesforce."
-date: 2026-12-26T12:00:00.000Z
+description: "What Marcus Ericsson has built and led at Twilio Segment, Mixmax, a Y Combinator-backed fintech and Salesforce."
+date: 2026-12-27T12:00:00.000Z
 ---
 
-Engineering people leader with 19 years of experience building high-scale products in category-defining companies.
+I've spent 19 years building large-scale products, first as an engineer and now leading the people who build them.
 
 ## Twilio Segment
 
-**Director of Engineering** (from Staff Engineer) · 2019 to present · San Francisco
+**Director of Engineering** · 2019 to present
 
-Twilio Segment is the industry-leading Customer Data Platform (CDP). Segment brings together clean, consented customer data for real-time and AI-driven insights so companies can best connect with and serve their customers.
+I lead Audiences & Journeys, the products companies use to turn their customer data into real-time, tailored experiences. I joined as a Staff Engineer before the Twilio acquisition and moved into people leadership. At its peak my organization was about 50 engineers and 5 engineering managers.
 
-I joined Segment as a Staff Engineer, moved into people leadership, and advanced to the role of Director of Engineering (promoted three times). During my tenure, Segment was acquired by Twilio for $3.2 billion. I lead our Audiences & Journeys products, enabling companies to build real-time tailored customer experiences. I have proven experience working with diverse stakeholders, from enterprise customers to GTM partners, professional services, and third-party partner developers.
+I led the zero-to-one development of [Linked Audiences](https://www.twilio.com/en-us/press/releases/linked-audiences), now a major driver of large new enterprise deals. I also built Segment Developer Center. Its open source SDK, [action-destinations](https://github.com/segmentio/action-destinations), has 350+ contributors, and more than 50 partners have used it to add their own integrations.
 
-- **Execution:** Led development of the new flagship product [Segment Linked Audiences](https://www.twilio.com/en-us/press/releases/linked-audiences), a complex zero-to-one delivery across multiple groups. Linked Audiences is a major driver in large new enterprise deals.
-- **Strategic:** Built Segment Developer Center, launching a new typesafe, declarative, low-code/no-code customer experience. The [segmentio/action-destinations](https://github.com/segmentio/action-destinations) SDK has 350+ contributors and enabled 50+ partners (from startups to public companies) to contribute integrations to the Segment catalog.
-- **Technical:** Scaled systems handling 1T rows per month into customer data warehouses and streaming up to 1.5M events/second to third-party marketing and ad-tech tools. Golang, Node.js, AWS, Kafka, GraphQL etc.
-- **People:** Grew a high-performing remote organization, hiring 20+ individuals from university graduates to principal engineers and engineering managers; at peak ~50 engineers and 5 engineering managers. Experience leading an organization three levels deep. Formed new teams with new charters. Celebrated shipping with ~20 engineering blog posts.
+The systems behind this work load a trillion rows a month into customer data warehouses and stream up to 1.5 million events a second to marketing and ad tools.
 
-## Startups: Mixmax & YC-backed startup
+## Startups
 
-**Tech Lead** · 2017 to 2019 · San Francisco
+**Tech Lead and CTO** · 2017 to 2019
 
-Expanded my leadership and technical background by contributing to multiple startups, including Mixmax, a leading sales engagement tool, and a Y Combinator-backed fintech startup. Wore multiple hats, including pre-sales, to deliver results.
-
-- Tech lead for the Mixmax Integrations Team. Implemented complex, high-value Salesforce and Twilio integrations.
-- CTO for a Y Combinator-funded fintech. Implemented flagship banking integration managing $10M in assets.
+At [Mixmax](https://mixmax.com/), a sales engagement tool, I was tech lead for integrations, including Salesforce and Twilio. As CTO of a Y Combinator-backed fintech, I built the banking integration that managed $10M in assets.
 
 ## Salesforce
 
-**Lead Member of Technical Staff** (from Associate Member of Technical Staff) · 2007 to 2017 · San Francisco
+**Lead Member of Technical Staff** · 2007 to 2017
 
-I formed my technical foundation at Salesforce, joining and contributing to major foundational components, working side by side with top architects. Promoted three times, finally returning as Salesforce Incubator Entrepreneur in Residence.
-
-- Designed and implemented the Topics Hierarchy System, backbone for Community Cloud, now a $4B+ ARR business.
-- Tech lead for the Topic Recommendations system, leveraging unsupervised machine learning / AI techniques.
-- Led and grew the quality engineering team and quality culture for a newly acquired startup based in Stockholm.
+I designed and built the Topics hierarchy, which became the backbone of Community Cloud, and was tech lead for topic recommendations, built on unsupervised machine learning. I also led and grew the quality engineering team at a newly acquired startup in Stockholm. I finished as an Entrepreneur in Residence in the Salesforce incubator.
 
 ## Education
 
-**University of Illinois Urbana-Champaign**, College of Engineering · B.S. Computer Science · 2007
+B.S. in Computer Science, University of Illinois Urbana-Champaign, 2007
