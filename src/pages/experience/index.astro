@@ -2,12 +2,12 @@
 import { getEntry, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 
-const resume = (await getEntry('pages', 'resume'))!;
-const { Content } = await render(resume);
+const experience = (await getEntry('pages', 'experience'))!;
+const { Content } = await render(experience);
 ---
 
-<Layout title="Resume" description={resume.data.description} path="/resume/" profile>
-  <article class="resume">
+<Layout title="Experience" description={experience.data.description} path="/experience/" profile>
+  <article class="experience">
     <header class="post-header">
       <h1 class="post-title">Marcus Ericsson</h1>
       <p class="post-meta">San Francisco Bay Area<span class="print-only"> · mericsson.com</span></p>

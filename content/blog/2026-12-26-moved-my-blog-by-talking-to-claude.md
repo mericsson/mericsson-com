@@ -55,4 +55,4 @@ A personal blog is a forgiving place to try this. It's small, it's static, and u
 
 In 2017 I used this blog to learn React. This time I used it to learn how to work with agents. It was just as fun.
 
-The site is [open source](https://github.com/mericsson/mericsson-com), so you can read the pull requests (#37 to #49). If you've tried something similar, I'd love to compare notes!
+The site is [open source](https://github.com/mericsson/mericsson-com). If you've tried something similar, I'd love to compare notes!

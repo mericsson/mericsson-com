@@ -1,6 +1,6 @@
 ---
-title: Resume
-description: "Resume of Marcus Ericsson, engineering people leader with 19 years of experience at Twilio Segment, Mixmax, a Y Combinator-backed fintech and Salesforce."
+title: Experience
+description: "The experience of Marcus Ericsson, engineering people leader with 19 years of experience at Twilio Segment, Mixmax, a Y Combinator-backed fintech and Salesforce."
 date: 2026-12-26T12:00:00.000Z
 ---
 
