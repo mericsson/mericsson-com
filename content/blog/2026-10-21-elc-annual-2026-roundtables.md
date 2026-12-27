@@ -12,7 +12,7 @@ Last week I hosted two roundtables at [ELC Annual](https://sfelc.com/annual2026)
 
 Both topics are evergreen, but AI gives them a new edge. When building gets cheap, the hard part shifts to knowing what to build, and shipping it safely.
 
-The ground rule was to take ideas away, but not names or companies. So what follows is my own point of view and what stuck with me, not a transcript. Opinions are my own. :)
+The ground rule was to take ideas away, but not names or companies. So what follows is my own point of view and what stuck with me, not a transcript.
 
 ## Customer as North Star
 
