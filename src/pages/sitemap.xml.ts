@@ -10,7 +10,6 @@ export const GET: APIRoute = async () => {
       `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`,
       `  <url><loc>${site.url}/</loc></url>`,
       `  <url><loc>${site.url}/about/</loc></url>`,
-      `  <url><loc>${site.url}/experience/</loc></url>`,
       ...posts.map((p) => `  <url><loc>${p.url}</loc><lastmod>${p.updated}</lastmod></url>`),
       `</urlset>`,
       ``,
