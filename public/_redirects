@@ -19,7 +19,10 @@
 /stripe-and-github-pages /2015-02-07-stripe-and-github-pages/ 301
 /run-java-main-processes-in-play-framework/ /2014-05-26-run-java-main-processes-in-play-framework/ 301
 /run-java-main-processes-in-play-framework /2014-05-26-run-java-main-processes-in-play-framework/ 301
-# The page was called Resume until December 2026.
-/resume/ /experience/ 301
-/resume /experience/ 301
-/resume/index.md /experience/index.md 301
+# Resume, later called Experience, became part of About in December 2026.
+/resume/ /about/#work 301
+/resume /about/#work 301
+/resume/index.md /about/index.md 301
+/experience/ /about/#work 301
+/experience /about/#work 301
+/experience/index.md /about/index.md 301
