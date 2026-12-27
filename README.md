@@ -12,9 +12,9 @@ Needs Node 22 (see `.nvmrc`).
 
 `npm run dev`
 
-## Resume
+## About and resume
 
-The public resume at `/resume/` comes from `content/pages/resume.md`. This repo is public, so keep the phone number and email address out of it.
+`/about/` comes from `content/pages/about.md` and `/resume/` from `content/pages/resume.md`. This repo is public, so keep the phone number and email address out of it.
 
 ## New post
 
