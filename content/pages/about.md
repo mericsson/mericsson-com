@@ -1,12 +1,28 @@
 ---
 title: About
-description: "Marcus Ericsson is Director of Engineering at Twilio Segment. His work and experience, talks, projects, a short bio, and life outside of work."
-date: 2026-12-27T12:00:00.000Z
+description: "Marcus Ericsson is Director of Engineering at Twilio Segment. How he leads, his work and experience, talks, projects, a short bio, and life outside of work."
+date: 2026-12-28T12:00:00.000Z
 ---
 
 I'm Director of Engineering at Twilio Segment. I live in the San Francisco Bay Area.
 
 I write here about leading engineering teams and building with AI agents.
+
+## How I lead
+
+**Think like a GM.** Engineering leadership ultimately foots the bill for what we build and the impact it has. Twilio's [PM and EM rules of engagement](https://www.twilio.com/en-us/blog/archive/2021/product-manager-engineering-manager-rules-of-engagement) give product managers the why and the what. I still dig into both, because we share responsibility for the result. If a product isn't going to have the impact we need, that's where an engineering leader should spend energy, not on optimizing how a particular system is deployed.
+
+**Always be de-risking.** Engineering leadership is an exercise in de-risking, just like a startup. The work is to find the biggest risks and take them on early.
+
+**Don't delay pain.** Problems only get worse when they're ignored, so I take them head on and embrace the conflict that comes with it. When there are no known problems, I schedule a pre-mortem to find some.
+
+**Stay close to the customer.** Engineers do their best work with direct access to support queues, telemetry and customer calls. I want the people building the product to know who it's for.
+
+**Fix the class, not the instance.** After an incident, I ask what would prevent that whole type of failure, and who owns the decision to do it.
+
+**Write it down.** Written decisions let people work independently, and now they let agents do the same.
+
+**Hire for slope.** I care less about raw coding speed and more about how fast someone learns, and whether they get more curious as a problem gets harder.
 
 ## Work
 
