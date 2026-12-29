@@ -1,9 +1,11 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { formatShortDate, getPosts } from '../lib/posts';
+import { formatDate, formatShortDate, getPosts } from '../lib/posts';
 import { site } from '../lib/site';
 
 const posts = await getPosts();
+const selected = posts.filter((post) => post.featured);
+const more = posts.filter((post) => !post.featured);
 
 interface Item {
   url: string;
@@ -15,64 +17,71 @@ const favorites: Item[] = [
   {
     url: 'https://themanagershandbook.com/',
     name: "The Manager's Handbook",
-    description: "Guide to engineering management from Clearbit's CEO.",
+    description: "A guide to engineering management from Clearbit's CEO.",
   },
   {
     url: 'https://staffeng.com/book',
-    name: 'Staff Engineer by Will Larson',
-    description: 'Guide to understanding and being a great Staff+ engineer.',
+    name: 'Staff Engineer, by Will Larson',
+    description: 'What senior technical leaders do, and how to become one.',
   },
   {
     url: 'https://www.oreilly.com/library/view/the-managers-path/9781491973882/',
-    name: "The Manager's Path by Camille Fournier",
-    description: 'Prescriptive guide to all roles from intern to VP Eng.',
+    name: "The Manager's Path, by Camille Fournier",
+    description: 'A guide to every engineering leadership role, from mentor to CTO.',
   },
   {
     url: 'https://randsinrepose.com/archives/category/management/',
-    name: 'Rands in Repose - Management',
+    name: 'Rands in Repose, by Michael Lopp',
     description:
-      'Entertaining and enlightening stories from the trenches. Also in book form: Managing Humans and The Art of Leadership - Small Things Done Well.',
+      'Essays on management, also collected in Managing Humans and The Art of Leadership.',
   },
 ];
 ---
 
 <Layout title={site.tagline} path="/">
   <div class="intro">
-    <h1 class="intro-name">Marcus Ericsson</h1>
     <p>
-      Hi, I'm Marcus. I'm Director of Engineering at Twilio Segment, where I lead our Audiences &
-      Journeys products. Before that I worked at startups and spent ten years at Salesforce.
+      I'm Director of Engineering at Twilio Segment, where I lead our Audiences & Journeys products.
+      Before that I worked at startups and spent ten years at Salesforce.
     </p>
     <p>
-      I write about leading engineering teams, building with AI agents, and the small tools I make
-      for myself. New here? Start with the starred posts, or read <a href="/about/">more about me</a>.
+      I write about leading engineering teams and building with AI agents. You can read
+      more <a href="/about/">about my work</a>.
     </p>
   </div>
 
-  <h2 class="page-heading" id="writing">Writing</h2>
-  <ul class="post-list">
+  <h2 class="page-heading" id="writing">Selected writing</h2>
+  <ul class="post-list post-list-selected">
     {
-      posts.map((post) => (
+      selected.map((post) => (
         <li>
-          <div class="post-row">
-            <h3 class="post-link">
-              {post.featured && <span class="post-star" role="img" aria-label="Recommended">⭐</span>}
-              <a href={post.path}>{post.title}</a>
-            </h3>
-            <time class="post-meta" datetime={post.published}>{formatShortDate(post.published)}</time>
-          </div>
-          {post.featured && <p class="post-summary">{post.description}</p>}
+          <h3 class="post-link"><a href={post.path}>{post.title}</a></h3>
+          <time class="post-meta" datetime={post.published}>{formatDate(post.published)}</time>
+          <p class="post-summary">{post.description}</p>
         </li>
       ))
     }
   </ul>
 
-  <h2 class="page-heading">Favorites</h2>
-  <ul>
+  <h2 class="page-heading">More writing</h2>
+  <ul class="post-list">
+    {
+      more.map((post) => (
+        <li class="post-row">
+          <h3 class="post-link"><a href={post.path}>{post.title}</a></h3>
+          <time class="post-meta" datetime={post.published}>{formatShortDate(post.published)}</time>
+        </li>
+      ))
+    }
+  </ul>
+
+  <h2 class="page-heading">Recommended reading</h2>
+  <ul class="post-list">
     {
       favorites.map((link) => (
         <li>
-          <a href={link.url} target="_blank" rel="noopener noreferrer">{link.name}</a> - {link.description}
+          <h3 class="post-link"><a href={link.url} target="_blank" rel="noopener noreferrer">{link.name}</a></h3>
+          <p class="post-summary">{link.description}</p>
         </li>
       ))
     }
