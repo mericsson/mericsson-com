@@ -35,6 +35,15 @@ Being accountable for the whole means something else. It means I should have a g
 
 If I can't explain why we're building something, I'm not ready to ask a team to build it. And if I disagree with the why, the time to say so is before we start, not in the retrospective.
 
+## Let others drive, and hold them to it
+
+Most of this happens through other people. As an engineering leader I don't need to write the strategy or the spec myself. I need to guide product leaders and other cross-functional partners to deliver the results we need, and that takes influence more than authority.
+
+- **Let them drive.** Whoever leads the why and the what should have real ownership of it. Taking the wheel every time I disagree makes for a weaker partner and a weaker plan.
+- **Guide with context.** Share what engineering sees first: what customers are running into, what the data says, and what an idea will really cost to build and run. A good question often does more than a counterproposal.
+- **Say what you need.** A clear problem, a measure of success, a decision by a certain date. People can't deliver on expectations they haven't heard.
+- **Hold them accountable throughout delivery.** Kickoff and launch are not enough. Keep checking whether the why still holds, what we've learned, and whether decisions are being made in time. Expect partners to hold engineering to the same standard.
+
 ## Spend energy where the risk is
 
 Engineering leadership is an exercise in de-risking, just like a startup. In a startup, nobody gets to say the technology was great and the business was someone else's job.
