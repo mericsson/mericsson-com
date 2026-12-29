@@ -4,9 +4,9 @@ description: "Marcus Ericsson is Director of Engineering at Twilio Segment. His 
 date: 2026-12-27T12:00:00.000Z
 ---
 
-Hi, I'm Marcus. I'm Director of Engineering at Twilio Segment. I live in the San Francisco Bay Area.
+I'm Director of Engineering at Twilio Segment. I live in the San Francisco Bay Area.
 
-I write here about leading engineering teams, building with AI agents, and the small tools I make for myself.
+I write here about leading engineering teams and building with AI agents.
 
 ## Work
 
@@ -46,7 +46,7 @@ B.S. in Computer Science, University of Illinois Urbana-Champaign, 2007
 
 ## Outside of work
 
-My parents are from Sweden, so I grew up speaking Swedish and visiting every summer. I'm teaching my two kiddos Swedish too.
+My parents are from Sweden, so I grew up speaking Swedish and visiting every summer. I'm teaching my two children Swedish too.
 
 I love skiing, pickup ultimate frisbee, and coffee, including roasting my own in a popcorn popper.
 
@@ -56,6 +56,6 @@ For event pages and introductions:
 
 > Marcus Ericsson is Director of Engineering at Twilio Segment, where he leads the Audiences & Journeys products. He joined Segment as a Staff Engineer in 2019. Before that he worked at startups including Mixmax, and spent ten years at Salesforce. He writes about engineering leadership and building with AI agents at mericsson.com.
 
-## Say hello
+## Contact
 
 If you're working through any of the same questions, I'd love to compare notes. My email and LinkedIn are at the bottom of this page.

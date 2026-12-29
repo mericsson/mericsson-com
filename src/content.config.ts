@@ -7,7 +7,7 @@ const schema = z.object({
   description: z.string(),
   // The last update. The publish date is the start of the file name.
   date: z.coerce.date(),
-  // Starred on the home page, with its description.
+  // Listed under "Selected writing" on the home page, with its description.
   featured: z.boolean().default(false),
 });
 

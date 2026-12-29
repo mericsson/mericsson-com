@@ -2,9 +2,16 @@
 import type { ComponentProps } from 'astro/types';
 import Footer from '../components/Footer.astro';
 import Seo from '../components/Seo.astro';
+import { site } from '../lib/site';
+import '@fontsource-variable/source-serif-4/wght.css';
+import '@fontsource-variable/source-serif-4/wght-italic.css';
+import '@fontsource-variable/libre-franklin/wght.css';
 import '../styles/global.css';
 
 type Props = ComponentProps<typeof Seo>;
+
+// The home page shows the name large, as its heading.
+const home = Astro.props.path === '/';
 ---
 
 <!doctype html>
@@ -13,22 +20,23 @@ type Props = ComponentProps<typeof Seo>;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <Seo {...Astro.props} />
-    <link rel="icon" href="/favicon.ico" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css?family=Source+Code+Pro&display=swap"
-    />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   </head>
   <body>
-    <header class="site-header">
+    <header class:list={['site-header', home && 'site-header-home']}>
       <div class="wrapper">
-        <a href="/" class="site-title">Marcus Ericsson</a>
+        {
+          home ? (
+            <h1 class="site-title">{site.title}</h1>
+          ) : (
+            <p class="site-title"><a href="/">{site.title}</a></p>
+          )
+        }
         <nav class="site-nav" aria-label="Main">
           <a href="/#writing">Writing</a>
           <a href="/about/">About</a>
-          <a href="/rss.xml">RSS</a>
         </nav>
       </div>
     </header>
