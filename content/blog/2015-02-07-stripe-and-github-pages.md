@@ -2,6 +2,7 @@
 title: Stripe and Github Pages
 description: "Comparing Squarespace, Square Market, PayPal and Stripe for a small pastry shop, and how I took payments on GitHub Pages with Stripe Checkout."
 date: 2015-02-07T12:00:00.000Z
+archived: true
 ---
 
 Recently, I was tasked with figuring out payment processing for a [pastry website](https://melangepastrylab.com).  It has been a while since I've looked at payment processing solutions.  I considered the following options:

@@ -5,7 +5,7 @@ import { site } from '../lib/site';
 
 const posts = await getPosts();
 const selected = posts.filter((post) => post.featured);
-const more = posts.filter((post) => !post.featured);
+const more = posts.filter((post) => !post.featured && !post.archived);
 
 interface Item {
   url: string;
@@ -74,6 +74,8 @@ const favorites: Item[] = [
       ))
     }
   </ul>
+
+  <p class="archive-link">Older posts are in the <a href="/archive/">archive</a>.</p>
 
   <h2 class="page-heading">Recommended reading</h2>
   <ul class="post-list">

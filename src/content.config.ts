@@ -9,6 +9,8 @@ const schema = z.object({
   date: z.coerce.date(),
   // Listed under "Selected writing" on the home page, with its description.
   featured: z.boolean().default(false),
+  // Listed on the Archive page instead of the home page.
+  archived: z.boolean().default(false),
 });
 
 const blog = defineCollection({

@@ -1,5 +1,5 @@
 ---
-title: Building Agents with Claude via Mobile
+title: Building Agents Without a Laptop
 description: "My laptop-free dev setup: a Digital Ocean droplet, the pi agent framework, and Claude Code on my iPhone for building and running small agents."
 date: 2026-02-19T12:00:00.000Z
 ---

@@ -1,5 +1,5 @@
 ---
-title: I Moved My Blog by Talking to Claude
+title: What a Site Migration Taught Me About Working with Agents
 description: "Gatsby to Astro and Netlify to Cloudflare in one conversation: how it worked, why MCP removed the friction, and what still needed me."
 date: 2026-12-26T12:00:00.000Z
 ---
