@@ -30,7 +30,7 @@ const home = Astro.props.path === '/';
       <div class="wrapper">
         {
           home ? (
-            <h1 class="site-title">{site.title}</h1>
+            <h1 class="site-title"><a href="/">{site.title}</a></h1>
           ) : (
             <p class="site-title"><a href="/">{site.title}</a></p>
           )
