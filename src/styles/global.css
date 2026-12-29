@@ -91,6 +91,13 @@ pre > code { padding: 0; }
 .post-content h3 { font-size: 22px; margin-top: 32px; margin-bottom: 8px; }
 .post-content h4 { font-size: 19px; }
 
+.post-content table { width: 100%; border-collapse: collapse; margin: 26px 0; font: 400 16px/1.5 var(--sans); overflow-wrap: normal; }
+.post-content th { text-align: left; font-weight: 600; color: var(--ink); border-bottom: 1px solid var(--ink); }
+.post-content td { border-bottom: 1px solid var(--rule); }
+.post-content th, .post-content td { padding: 10px 18px 10px 0; vertical-align: top; }
+.post-content th:last-child, .post-content td:last-child { padding-right: 0; }
+.post-content td:first-child { font-weight: 600; color: var(--ink); }
+
 .post-nav { display: flex; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid var(--rule); padding-top: 22px; }
 .post-nav a { flex: 0 1 46%; min-width: 220px; margin-bottom: 18px; }
 .post-nav .post-meta { display: block; }

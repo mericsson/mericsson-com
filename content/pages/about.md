@@ -10,7 +10,7 @@ I write here about leading engineering teams and building with AI agents.
 
 ## How I lead
 
-**Think like a GM.** Engineering leadership ultimately foots the bill for what we build and the impact it has. Twilio's [PM and EM rules of engagement](https://www.twilio.com/en-us/blog/archive/2021/product-manager-engineering-manager-rules-of-engagement) give product managers the why and the what. I still dig into both, because we share responsibility for the result. If a product isn't going to have the impact we need, that's where an engineering leader should spend energy, not on optimizing how a particular system is deployed.
+**Think like a GM.** Every software project comes down to a few questions: why, what, how, who and when. They're a good way to divide up the work, and you can draw a RACI for each one. But engineering is ultimately accountable for all of them, and engineering leaders need to embrace that for a product to succeed. I wrote more in [Engineering Is Accountable for the Why](/2026-12-28-engineering-is-accountable-for-the-why/).
 
 **Always be de-risking.** Engineering leadership is an exercise in de-risking, just like a startup. The work is to find the biggest risks and take them on early.
 
