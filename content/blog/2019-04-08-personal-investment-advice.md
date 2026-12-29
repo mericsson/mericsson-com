@@ -2,6 +2,7 @@
 title: Personal Investment Advice
 description: "How I think about investing: keep costs low with index funds, use tax-advantaged accounts first, and pick an asset allocation you can stick with."
 date: 2026-12-26T12:00:00.000Z
+archived: true
 ---
 
 A friend recently asked me for advice on how to get started with investing their money. Here is a quick writeup I shared with him.

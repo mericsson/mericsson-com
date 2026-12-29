@@ -4,6 +4,10 @@ import { site } from '../lib/site';
 
 export const GET: APIRoute = async () => {
   const posts = await getPosts();
+  const list = (archived: boolean) =>
+    posts
+      .filter((p) => p.archived === archived)
+      .map((p) => `- [${p.title}](${p.url}index.md): ${p.published}. ${p.description}`);
   return new Response(
     [
       `# ${site.title}`,
@@ -16,7 +20,11 @@ export const GET: APIRoute = async () => {
       ``,
       `## Posts`,
       ``,
-      ...posts.map((p) => `- [${p.title}](${p.url}index.md): ${p.published}. ${p.description}`),
+      ...list(false),
+      ``,
+      `## Archive`,
+      ``,
+      ...list(true),
       ``,
     ].join('\n')
   );

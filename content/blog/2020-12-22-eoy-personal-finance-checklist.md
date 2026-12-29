@@ -2,6 +2,7 @@
 title: EOY Personal Finance Checklist
 description: "My year-end personal finance checklist: spend the FSA, harvest tax losses, review kids' UTMA accounts, plan donations and check 401k contributions."
 date: 2026-12-26T12:00:00.000Z
+archived: true
 ---
 
 I am so thankful every year to disconnect around the holidays and this year is no exception.

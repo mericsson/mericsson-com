@@ -20,7 +20,7 @@ I led the zero-to-one development of [Linked Audiences](https://www.twilio.com/e
 
 The systems behind this work load a trillion rows a month into customer data warehouses and stream up to 1.5 million events a second to marketing and ad tools.
 
-If you're joining my team, or wondering what that's like, read [How I work with my team](/2022-12-30-about-me/).
+If you're joining my team, or wondering what that's like, read [How I Work with My Team](/2022-12-30-about-me/).
 
 ### Startups
 

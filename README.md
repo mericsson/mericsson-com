@@ -30,7 +30,7 @@ date: 2026-01-01T12:00:00.000Z
 
 `date` is the last update. When it differs from the file name, the post shows "Updated".
 
-Add `featured: true` to list a post under "Selected writing" on the home page, with its description. Keep it to the best three or four.
+Add `featured: true` to list a post under "Selected writing" on the home page, with its description. Keep it to the best three or four. Add `archived: true` to list it on `/archive/` instead of the home page. Its address stays the same.
 
 ## Build
 
